@@ -1,6 +1,6 @@
 # Heart Disease Risk: A SQL-First Analysis
 
-> A SQL audit of a popular heart-disease dataset found **50 fabricated patient records** and a **target label that is inverted**. After cleaning, a **6-flag risk score written in plain SQL** matches machine-learning models (cross-validated AUC 0.914 vs. 0.918).
+> A SQL audit of a popular heart-disease dataset found **50 fabricated patient records** and a **target label that is inverted**. After cleaning, a **6-flag risk score written in plain SQL** matches machine-learning models (cross-validated AUC 0.914 vs. 0.918). (visit heart-disease-sql-analysis folder)
 
 ![SQL](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
